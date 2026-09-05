@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit the post</title>
+    <link rel="stylesheet" href="/edit.css">
+</head>
+<body>
+    <div class="post-edit">
+        <h1>Edit your post</h1>
+        <p>Post id:<%= post.id %></p>
+        <p>Username : @<%= post.username %></p>
+
+         <form method="post" enctype="multipart/form-data" action="/Posts/<%=post.id%>?_method=PATCH" >
+            <textarea name="caption" ><%=post.caption%></textarea>
+            <br>
+           <input type="file" name="image" id="image" class="img">
+            <br>
+           <button>Sumbit</button>
+        </form>
+    </div>
+</body>
+</html>

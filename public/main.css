@@ -1,0 +1,434 @@
+*{
+      font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    margin: 0%;
+    background-color: black;
+}
+
+.main{
+    
+    display: flex;
+    flex-direction: row;
+    color: white;
+  
+}
+
+.left-panel{
+    background-color: black;
+    height: 100vh;
+    width: 30%;
+    display: flex;
+    flex-direction: row;
+    position:fixed;
+}
+
+.blank{
+    height: 100vh;
+    width:35%;
+    /* border: 2px solid green; */
+}
+
+.nav{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.nav-options{
+    height:3rem;
+    width:17rem;
+    /* border: 1px solid yellow; */
+    border-radius:25px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    
+}
+
+.nav-options > i , img {
+    margin-left: 10px;
+}
+
+.nav-options > img {
+    border-radius: 15px;
+}
+
+.nav-options>span{
+    margin-left: 25px;
+}
+
+.nav-options > a{
+    color: white;
+    text-decoration: none;
+}
+
+.nav-icon{
+    width: 30%;
+}
+
+.post-btn{
+    background-color: white;
+    color: black;
+    margin-top: 1rem;
+    margin-left: 0.75rem;
+    width:11rem;
+}
+
+.post-btn >span{
+    margin-left: 2rem;
+}
+
+.profile-btn{
+    margin-top: 60px;
+    font-size:0.8rem;
+}
+
+
+
+.profile-btn > img{
+    margin-left: 5px;
+    margin-right: 15px;
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+
+
+}
+
+.username{
+    font-size: 1.2rem;
+    display:flex;
+    flex-direction:column;
+}
+
+.nav-options:hover{
+    background-color:rgba(199, 191, 181, 0.2);
+}
+
+
+
+/* form this we start the post section  */
+
+.post{
+    /* border: 2px solid rgba(255, 255, 255,0.1); */
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    margin-left: 30%;
+}
+
+.content{
+    background-color: rgba(0, 0, 0,0.5);
+    backdrop-filter: blur(10px);  /* blur the scrolling content behind it */
+    border: 1px solid rgba(255, 255, 255,0.3);
+    height: 10vh;
+    width: 40.1%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+}
+
+.content-type{
+    
+    font-size: 1.2rem;
+    text-align: center;
+    width:50%;
+}
+
+.content-type:hover{
+    background-color: rgba(254, 254, 254,0.2);
+}
+
+
+
+
+.post-type{
+   /* border: 2px solid rgba(255, 255, 255,0.1);  */
+   /* border: none; */
+   height: 89vh; 
+   margin-top:73px;
+}
+
+
+.right-panel{
+    /* border: 2px solid rgb(249, 5, 5); */
+    height:99vh;
+    width: 30%;
+    position: fixed;
+    margin-left: 70%;
+    display: flex;
+    flex-direction:row;
+}
+
+.right-body{
+    /* border: 5px solid brown; */
+    margin-top: 10vh;
+    display: flex;
+    flex-direction: row;
+    overflow-y: auto; 
+}
+
+.right-body::-webkit-scrollbar {
+    display: none; /* Chrome, Safari */
+}
+
+.right-content{
+    
+    width: 80%;
+    /* border: 1px solid yellow; */
+    /* height: 100vh; */
+   
+}
+.right-blank{
+    /* border: 1px solid green; */
+    width: 20%;
+}
+
+.search-bar{
+    /* border: 1px solid blueviolet; */
+    height:10vh;
+    width:61.5vh;
+    position:fixed;    
+}
+
+.search-panel{
+    border: 0.5px solid rgba(251, 248, 245,0.3);
+    height: 40px;
+    width: 300px;
+    border-radius: 30px;
+    margin-left: 25px;
+    margin-top: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.search{
+    background-color: black;
+    border:none;
+    font-size: 15px;
+    color:white;
+    font-weight: 700;
+    font-size: 15px;
+    width: 80%;
+    height: 80%;
+
+}
+
+.search:focus{   /* it can remove the input bar border , By chatgpt*/
+    outline: none;   
+}
+
+.search-panel:focus-within {    /*By  chatgpt, when  click in the seacrh bar then there border will glow in the blue*/
+    box-shadow: 0 0 0 2px #1DA1F2; /* Twitter blue glow */ 
+}
+
+
+
+.Subscribe{
+    border: 1px solid rgba(255, 255, 255,0.3);
+    border-radius:2vh;
+    height:17vh;
+    width: 80%;
+    margin: auto;
+    padding: 5px;
+
+}
+
+.Subscribe>h2{
+  text-align: start;
+  margin:3px;
+}
+.Subscribe>p{
+    margin-top:3px;
+    margin-bottom:0% ;
+    padding:5px;
+    text-align: start;
+}
+
+.Subscribe-btn{
+    height: 5vh;
+    width: 17vh;
+    background-color: rgb(29, 155, 240);
+    border: none;
+    border-radius: 8vh;
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    margin-top: 5px;
+    margin-left: 5px;
+}
+
+.Subscribe-btn:hover{
+    background-color: rgba(29, 155, 240,0.8);
+    cursor: pointer;
+}
+
+.live-on{
+    height:30rem;
+    width: 80%;
+    margin: auto;
+    margin-top: 25px;
+    border: 1px solid rgba(255, 255, 255,0.3);
+    border-radius:2vh;
+}
+
+.live-on>h2{
+    margin: 0%;
+    text-align: start;
+    padding: 10px;
+}
+
+
+.live{
+    margin-top: 5px;
+    /* border: 1px solid firebrick; */
+    height:5rem;
+   
+}
+
+.live>h5{
+    margin:7px;
+    margin-left: 10px;
+}
+
+.live>span{
+    margin: 0%;
+    margin-left: 10px;
+}
+
+.live>h5>img{
+    margin: 0%;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    margin-right: 5px;
+}
+
+
+.Post-button{
+    text-decoration: none;
+    color: black;
+    font-size: 2rem;
+    font-weight: 600;
+    text-align: center;
+
+}
+
+.all-post{
+    height: 36rem;
+    width:100%;
+    border: 2px solid rgba(255, 255, 255,0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+}
+
+.all-post:hover{
+    background-color: rgb(255, 255, 255,0.05);
+}
+
+.all-post>h3{
+    margin: 0px 0px 0px 35px;
+    font-size: 1rem;
+}
+.post-img{
+    height: 25rem;
+    width:70%;
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    border-radius: 2rem;
+    margin-top: 2rem;
+    margin-left: 5.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.post-img>img{
+    height: 22rem;
+    width: 22rem;
+    border-radius: 1rem;
+}
+
+.post-icon{
+    height: 1.5rem;
+    width:1.5rem;
+    border-radius: 50%;
+}
+
+.all-post>span{
+    text-align: start;
+    margin-top: 5px;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+}
+
+.all-post>span>img{
+    margin-right: 5px;
+}
+
+.in-detail{
+    margin-top: 5rem;
+}
+.nav-btn{
+    
+    display: flex;
+    align-items: center;
+    margin-left: 7.5rem;
+    /* margin-top: 3rem; */
+    
+}
+
+.nav-btn>span>a{
+    
+    text-decoration: none;
+    color: black;
+    padding: 2px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    margin:5px;
+    margin-right: 50px;
+}
+
+
+.dlt-btn{
+    margin-left:10px;
+}
+
+.bottom-icons{
+    margin: 0%;
+    margin-top: 25px;
+    margin-left: 50px;
+}
+
+
+.bottom-icons>span{
+   
+   margin-right: 60px;
+   margin-top:5px;
+  
+}
+
+
+.bottom-icons>span>i{
+    height: 2.4rem;
+    width: 2.4rem;
+}
+
+
+.bottom-icons>span>i:hover{
+    color: #1DA1F2;
+}
+
+
+
+
+
+

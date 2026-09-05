@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Twitter</title>
+    <link rel="icon" href="/uploads/Twiter-icon.png">
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <link rel="stylesheet" href="/main.css">
+</head>
+
+<body>
+<div class="main">
+   <div class="left-panel">
+        <div class="blank">
+        </div>
+
+        <div class="nav">
+            <div class="nav-options nav-icon">
+                <img src="/uploads/Twiter-icon.png" >
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-house"></i>
+                <span>
+                    Home
+                </span>
+            </div>
+
+            <div class="nav-options">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <span>
+                    Explore
+                </span>
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-bell"></i>
+                <span>
+                    Notifications
+                </span>
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-envelope"></i>
+                <span>
+                    Messages
+                </span>
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-g"></i>
+                <span>
+                    Grock
+                </span>
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-bookmark"></i>
+                <span>
+                    Bookmark
+                </span>
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-users"></i>
+                 <span>
+                    Communities
+                 </span>
+            </div>
+            <div class="nav-options">
+                <img src="/uploads/Twiter-icon.png" >
+                <span>
+                    Premium
+                </span>
+            </div>
+            <div class="nav-options">
+                <i class="fa-solid fa-user"></i>
+                <span>
+                    Profile
+                </span>
+            </div>
+            <div class="nav-options">
+                 <img src="/uploads/message.png">
+                 <span>
+                    More
+                 </span>
+            </div>
+
+            <div class="nav-options post-btn" >
+                <span >
+                    <a href="http://localhost:8080/posts/new" class="Post-button">Add Post</a>
+                    
+                </span>
+            </div>
+            <div class="nav-options profile-btn">
+                <img src="/uploads/profile.jpg">
+                <div class="username">
+                   <span>Username</span>
+                   <span>@userid</span>
+                </div>
+                
+            </div>
+        </div>
+   </div>
+
+
+
+   <div class="post">
+        <div class="content">
+            <div class="content-type">
+                <span>
+                    For-You
+                </span>
+            </div>
+            <div class="content-type">
+                <span>
+                    Following
+                </span>
+            </div>
+            
+        </div>
+
+        <div class="post-type">
+
+            <% for(post of posts) { %>
+            <div class="all-post">
+                    <span>
+                    <img src="<%= post.image %>" alt="#" class="post-icon">
+                     @<%=post.username%>
+                     </span>
+                  <h3><%= post.caption %></h3>
+                  <div class="post-img">
+                 <img src=" <%= post.image %>" alt="#">
+                 </div>
+                 
+                 <div class="bottom-icons">
+                    <span><i class="fa-regular fa-message"></i></span>
+                    <span><i class="fa-solid fa-arrows-rotate"></i></span>
+                    <span><i class="fa-regular fa-heart"></i></span>
+                    <span> <i class="fa-solid fa-chart-column"></i></span>
+                    <span><i class="fa-regular fa-bookmark"></i>
+                        <i class="fa-solid fa-arrow-up-from-bracket"></i>
+                    </span>
+                 </div>
+                <nav class="nav-btn">
+                 <span><a href="http://localhost:8080/posts/<%=post.id%>"  class="in-detail">See in details</a></span>
+                 <span><a href="http://localhost:8080/posts/<%=post.id%>/edit">Edit</a></span>
+                 <span>
+                 <form  method="post" action="http://localhost:8080/posts/<%=post.id%>?_method=DELETE" >
+                    <button class="dlt-btn">DELETE</button>
+                 </form>
+                 </span>
+                 </nav>
+            </div>
+            <% } %>
+        </div>
+   </div>
+
+
+
+
+
+
+   <div class="right-panel">
+         
+        <div class="search-bar">
+            <div class="search-panel">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input  type="text"class="search" placeholder="Search">
+            </div>
+        </div> 
+
+       <div class="right-body">
+           <div class="right-content">
+               <div class="Subscribe">
+                   <h2>Subscribe to Premium</h2>
+                   <p>Subscribe to unlock new features and if eligible, receive a share of revenue.</p>
+                   <form action="#">
+                        <button class="Subscribe-btn">Subscribe</button>
+                   </form>
+               </div>
+
+                <div class="live-on">
+                  <h2>Live On X</h2>
+                  <div class="live">
+                      <h5>
+                          <img src="/uploads/Aajtak.png" >
+                          Aaj Tak
+                          <i class="fa-regular fa-circle-check"></i>
+                        </h5>
+                        <span>
+                         LIVE: बिहार का बाज़ीगर कौन?
+                       </span>
+                  </div>
+
+                  <div class="live">
+                      <h5> 
+                        <img src="/uploads/Indiatv.png" >
+                          India TV
+                          <i class="fa-regular fa-circle-check"></i>
+                        </h5>
+                        <span>
+                             India Fast Today
+                    </span>                      
+                  </div>
+
+                  <div class="live">
+                      <h5>
+                        <img src="/uploads/TV9.png" >
+                          TV9 Gujarati
+                          <i class="fa-regular fa-circle-check"></i>
+                    </h5>
+                    <span>
+                        Gujarat Top 10 :
+                        
+                    </span>
+                  </div>
+
+                  <div class="live">
+                      <h5>
+                        <img src="/uploads/Sandesh.png" >
+                          Sandesh
+                          <i class="fa-regular fa-circle-check"></i>
+                    </h5>
+                    <span>
+                        Sandesh News
+                    </span>
+                  </div>
+
+                  <div class="live">
+                      <h5>
+                        <img src="/uploads/IndiaToday.png" >
+                          India Today
+                          <i class="fa-regular fa-circle-check"></i>
+                    </h5>
+                    <span>
+                    India Today Live
+                </span>
+                  </div>
+                 
+                </div>
+           </div>
+           
+            <div class="right-blank">
+    
+            </div>
+
+        </div>
+           
+        
+    </div>
+</div>
+</body>
+
+</html>

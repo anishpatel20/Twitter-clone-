@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Post</title>
+    <link rel="stylesheet" href="/show.css">
+</head>
+<body>
+    <div class="post">
+        <span>   
+         <img src="<%=post.image%>" alt="#" class="post-icon">
+         <span>@<%=post.username%></span>
+        </span>
+        <h4><%=post.caption%></h4>
+        <div class="post-img-div">
+            <img src="<%=post.image%>" alt="#" class="post-img">
+        </div>
+        <h5>Post id:<%=post.id%></h5>
+    </div>
+</body>
+</html>

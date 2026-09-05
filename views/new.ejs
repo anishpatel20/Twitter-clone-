@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Post</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/new.css">
+</head>
+<body>
+
+    <div class="posts">
+        <h1>Add New Post</h1>
+
+    <form action="/posts" method="post" enctype="multipart/form-data">
+        <input type="text" name="username" placeholder="Enter the username" class="text">
+        <br><br>
+        <textarea name="caption" placeholder="Enter the Cation" class="text"></textarea>
+        <br><br>
+        <label for="image">Upload File <i class="fa-solid fa-upload"></i> </label>
+        <input type="file" accept="image/*" name="image" id="image" hidden>
+         <div><button class="submit-btn">Submit</button></div>
+    </form>
+
+    </div>
+</body>
+</html>
